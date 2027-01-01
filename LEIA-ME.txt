@@ -1,0 +1,15 @@
+MunnizX — PWA V87 / GitHub Pages
+
+1. Crie um repositório no GitHub (ex.: munnizx).
+2. Extraia o ZIP e envie index.html, manifest.webmanifest, sw.js, pasta icons/ e .nojekyll para a raiz do repositório. Este LEIA-ME é opcional.
+3. Settings > Pages > Build and deployment > Deploy from a branch > main > /(root) > Save.
+4. Abra o endereço HTTPS publicado em Settings > Pages (exemplo: https://SEU-USUARIO.github.io/munnizx/). Não use o endereço github.com do repositório nem o link raw.
+
+ANDROID: Chrome > menu ⋮ > Instalar app ou Adicionar à tela inicial. O navegador decide quando oferece a instalação.
+iOS: Safari > Compartilhar > Adicionar à Tela de Início > Adicionar. Se houver a opção Abrir como App, habilite-a. O nome é MunnizX.
+
+Após o primeiro carregamento e a ativação do service worker, o painel funciona offline; a abertura dos jogos depende do sistema e dos apps instalados. O painel é um simulador visual, não altera os jogos.
+
+INTEGRIDADE: Não edite index.html, sw.js ou os arquivos do manifest/ícones sem recriar os hashes. A proteção verifica a página na abertura; o service worker valida os bytes do HTML antes de servi-lo online ou offline. O verificador local não é inviolável: quem controla todos os arquivos pode remover ou substituir a proteção. Para futuras versões, atualize o HTML e o worker juntos; se houver conflito com cache antigo, remova os dados do site e abra o endereço novamente.
+
+Não renomeie arquivos nem mova a pasta icons. O pacote funciona em subpastas do GitHub Pages por usar caminhos relativos.
